@@ -1,0 +1,4 @@
+flask==2.3.2
+psycopg2-binary==2.9.6
+influxdb-client==1.35.0
+cassandra-driver==3.25.0
